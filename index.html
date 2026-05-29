@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO AVANÇADO -->
+    <title>Cheiro & Pão | Padaria Artesanal e Delicatessen em Lauro de Freitas - BA</title>
+    <meta name="description"
+        content="Aqui o café da manhã vira um ritual especial. Padaria, delicatessen e empório gourmet em Buraquinho, Lauro de Freitas. Mais de 20 tipos de pães artesanais!">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Cheiro & Pão">
+    <meta name="keywords"
+        content="padaria Lauro de Freitas, café da manhã Lauro de Freitas, pães artesanais Bahia, delicatessen Buraquinho, buffet café da manhã Lauro de Freitas">
+    <link rel="canonical" href="https://cheiroepao.com.br">
+
+    <!-- OPEN GRAPH & TWITTER CARD -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cheiro & Pão | O Seu Ritual Matinal em Lauro de Freitas">
+    <meta property="og:description"
+        content="Café da manhã completo, pães artesanais e ambiente acolhedor no Leblon Center.">
+    <meta property="og:url" content="https://cheiroepao.com.br">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Cheiro & Pão">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cheiro & Pão | Padaria Gourmet em Lauro de Freitas">
+    <meta name="twitter:description" content="Padaria artesanal, delicatessen e buffet de café da manhã.">
+
+    <!-- SEGURANÇA BÁSICA -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+
+    <!-- FAVICON SVG -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥐</text></svg>">
+
+    <!-- PERFORMANCE E FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- ESTILOS CSS -->
+    <style>
+        /* VARIÁVEIS CSS PADRÃO DA IDENTIDADE VISUAL */
+        :root {
+            --primary: #6b3a2a;
+            /* Marrom quente - remetendo ao café/pão */
+            --secondary: #d4a853;
+            /* Dourado/trigo - cor da crosta */
+            --accent: #4a7c59;
+            /* Verde ervas - frescor */
+            --bg: #fdf6ec;
+            /* Creme/marfim - fundo quente */
+            --bg-dark: #4a271d;
+            /* Marrom mais escuro para contrastes */
+            --text: #2c1810;
+            /* Texto principal escuro */
+            --text-muted: #5c433b;
+            /* Texto secundário */
+            --white: #ffffff;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            --shadow-sm: 0 2px 8px rgba(107, 58, 42, 0.1);
+            --shadow-md: 0 4px 20px rgba(107, 58, 42, 0.15);
+            --shadow-lg: 0 10px 40px rgba(107, 58, 42, 0.2);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        /* RESET BÁSICO */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* HEADER FIXO */
+        .header {
+            background: rgba(253, 246, 236, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+            border-bottom: 1px solid rgba(107, 58, 42, 0.1);
+            padding: 16px 0;
+            transition: var(--transition);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 700;
+            color: var(--text);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* BOTÕES */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            animation: pulse-btn 3s infinite;
+            transition: var(--transition);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.1);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            font-weight: 700;
+            transition: var(--transition);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        @keyframes pulse-btn {
+
+            0%,
+            100% {
+                box-shadow: 0 4px 15px rgba(107, 58, 42, 0.4);
+            }
+
+            50% {
+                box-shadow: 0 6px 30px rgba(107, 58, 42, 0.7);
+            }
+        }
+
+        /* HERO - FOTO COMIDA + OVERLAY */
+        .hero {
+            position: relative;
+            padding: 200px 0 120px;
+            background: linear-gradient(rgba(44, 24, 16, 0.7), rgba(44, 24, 16, 0.8)), url('https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            margin-bottom: 24px;
+            color: var(--secondary);
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: var(--bg);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* BADGE MAIS DE 20 TIPOS (COMPONENTE OBRIGATÓRIO) */
+        .badge-artesanal {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--secondary);
+            color: var(--text);
+            padding: 12px 32px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow-lg);
+            border: 4px solid var(--bg);
+            white-space: nowrap;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* STATS BAR */
+        .stats-bar {
+            background: var(--bg);
+            padding: 80px 0 40px;
+            text-align: center;
+            border-bottom: 1px solid rgba(107, 58, 42, 0.1);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .stat-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            margin-top: 8px;
+            font-weight: 700;
+        }
+
+        /* O RITUAL DO CAFÉ DA MANHÃ (COMPONENTE OBRIGATÓRIO) */
+        .ritual-section {
+            background: var(--white);
+        }
+
+        .ritual-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .ritual-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .ritual-content h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .ritual-content p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        /* DESTAQUE BUFFET & HORÁRIO DE PICO */
+        .buffet-highlight {
+            background: var(--bg);
+            border-left: 4px solid var(--secondary);
+            padding: 24px;
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            margin-bottom: 24px;
+        }
+
+        .buffet-highlight h4 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .peak-hour {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            color: var(--accent);
+            background: rgba(74, 124, 89, 0.1);
+            padding: 12px 20px;
+            border-radius: 50px;
+            display: inline-flex;
+        }
+
+        /* CATEGORIAS DO CARDÁPIO COM FILTROS JS (COMPONENTE OBRIGATÓRIO) */
+        .menu-section {
+            background: var(--bg);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            color: var(--primary);
+        }
+
+        /* Filtros */
+        .menu-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 24px;
+            background: transparent;
+            border: 2px solid var(--secondary);
+            color: var(--text);
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'Lato', sans-serif;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--secondary);
+            color: var(--text);
+        }
+
+        /* Cards Fotográficos com Overlay Escuro */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .category-card {
+            position: relative;
+            height: 280px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+
+        .category-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .category-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(44, 24, 16, 0.9) 0%, rgba(44, 24, 16, 0.3) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 24px;
+        }
+
+        .category-overlay h3 {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-bottom: 4px;
+        }
+
+        .category-overlay p {
+            color: var(--white);
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* AVALIAÇÕES COM ESTRELAS */
+        .testimonials {
+            background: var(--white);
+        }
+
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .test-card {
+            background: var(--bg);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            border-top: 4px solid var(--secondary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .test-stars {
+            color: var(--secondary);
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+            font-size: 1.2rem;
+        }
+
+        .test-quote {
+            font-style: italic;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--text);
+            margin-bottom: 24px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .test-avatar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .avatar-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        /* GALERIA HORIZONTAL (AMBIENTE) */
+        .gallery-container {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            padding-bottom: 24px;
+            scrollbar-width: none;
+        }
+
+        .gallery-container::-webkit-scrollbar {
+            display: none;
+        }
+
+        .gallery-item {
+            min-width: 300px;
+            height: 200px;
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* LOCALIZAÇÃO MAPA */
+        .map-section {
+            padding-bottom: 0;
+        }
+
+        .map-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            margin-top: 40px;
+        }
+
+        .map-info {
+            background: var(--primary);
+            color: var(--white);
+            padding: 50px;
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .map-info h3 {
+            color: var(--secondary);
+            margin-bottom: 16px;
+            font-size: 2rem;
+        }
+
+        .map-iframe {
+            flex: 2;
+            min-width: 300px;
+            min-height: 450px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: var(--bg-dark);
+            color: var(--white);
+            padding: 80px 0 40px;
+            margin-top: 60px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer h3 {
+            font-size: 1.4rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-icon:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        /* WHATSAPP FLOAT */
+        .wa-float {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            height: 52px;
+            border-radius: 50px;
+            background: #25d366;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 0 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45);
+            z-index: 1000;
+            animation: wa-pulse 2.5s infinite;
+            transition: var(--transition);
+        }
+
+        .wa-float:hover {
+            transform: translateY(-2px) scale(1.03);
+            color: var(--white);
+        }
+
+        @keyframes wa-pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            }
+
+            50% {
+                box-shadow: 0 6px 30px rgba(37, 211, 102, 0.7);
+            }
+        }
+
+        /* CTA BAR FIXA (DELIVERY/IFOOD SEMPRE VISÍVEL) */
+        .cta-bar {
+            position: fixed;
+            bottom: -100px;
+            left: 0;
+            right: 0;
+            background: var(--primary);
+            border-top: 3px solid var(--secondary);
+            padding: 16px 24px;
+            z-index: 998;
+            transition: bottom 0.4s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            color: var(--white);
+            font-weight: 700;
+        }
+
+        .cta-bar.show {
+            bottom: 0;
+        }
+
+        .cta-bar a {
+            background: #ea1d2c;
+            color: var(--white);
+            padding: 8px 24px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .cta-bar a:hover {
+            filter: brightness(1.1);
+        }
+
+        /* BOTÃO VOLTAR AO TOPO (ESQUERDA) */
+        .back-to-top {
+            position: fixed;
+            bottom: 28px;
+            left: 28px;
+            width: 45px;
+            height: 45px;
+            background: var(--bg-dark);
+            color: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--secondary);
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+            z-index: 999;
+            box-shadow: var(--shadow-sm);
+            font-size: 1.2rem;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .back-to-top:hover {
+            background: var(--secondary);
+            color: var(--bg-dark);
+            transform: translateY(-3px);
+        }
+
+        /* SCROLL REVEAL */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* UTILS */
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SEÇÃO: HEADER FIXO -->
+    <header class="header" id="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" style="color: var(--secondary);">
+                    <path d="M7 17a4.5 4.5 0 0 1-4.5-4.5C2.5 9 6 3 12 3s9.5 6 9.5 9.5A4.5 4.5 0 0 1 17 17H7z" />
+                    <path d="M12 17v5" />
+                    <path d="M7 17v5" />
+                    <path d="M17 17v5" />
+                </svg>
+                Cheiro & Pão
+            </a>
+            <nav class="nav-links">
+                <a href="#ritual">O Ritual</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="https://api.whatsapp.com/send?phone=5571986670149&text=Olá!" target="_blank"
+                    rel="noopener noreferrer nofollow" class="btn-primary" style="padding: 10px 24px;">Fazer Pedido</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO: HERO (LAYOUT E) -->
+    <section class="hero">
+        <div class="container reveal">
+            <h1>Aqui o café da manhã<br>vira um ritual especial</h1>
+            <p>Padaria artesanal, delicatessen e empório gourmet em Lauro de Freitas. Produtos premium e receitas feitas
+                com tempo e amor pelas nossas empreendedoras.</p>
+            <div class="hero-buttons">
+                <a href="#cardapio" class="btn-primary">Ver o Cardápio</a>
+                <a href="https://www.instagram.com/cheiroepao/" target="_blank" rel="noopener noreferrer nofollow"
+                    class="btn-secondary">Siga no Instagram</a>
+            </div>
+        </div>
+        <!-- BADGE OBRIGATÓRIO -->
+        <div class="badge-artesanal reveal">
+            <span>🥖 Mais de 20 tipos de pães artesanais</span>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: BARRA DE ESTATÍSTICAS -->
+    <div class="stats-bar">
+        <div class="container stats-grid reveal">
+            <div>
+                <div class="stat-num">4.3★</div>
+                <div class="stat-label">Google Avaliações</div>
+            </div>
+            <div>
+                <div class="stat-num">1.276</div>
+                <div class="stat-label">Clientes Satisfeitos</div>
+            </div>
+            <div>
+                <div class="stat-num">20+</div>
+                <div class="stat-label">Tipos de Pães</div>
+            </div>
+            <div>
+                <div class="stat-num">100%</div>
+                <div class="stat-label">Gestão Feminina</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO: O RITUAL DO CAFÉ DA MANHÃ (COMPONENTE OBRIGATÓRIO) -->
+    <section id="ritual" class="section-padding ritual-section">
+        <div class="container ritual-grid">
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Mesa de café da manhã farta"
+                    style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+            </div>
+            <div class="ritual-content reveal">
+                <h2>O ritual do café da manhã</h2>
+                <p>Acreditamos que a primeira refeição do dia não deve ser feita com pressa. É o momento de sentar,
+                    sentir o aroma do café moído na hora, ouvir o som da crosta do pão se partindo e desfrutar do
+                    ambiente acolhedor da nossa casa.</p>
+
+                <!-- DESTAQUE BUFFET -->
+                <div class="buffet-highlight">
+                    <h4>⚖️ Buffet de Café da Manhã por Peso</h4>
+                    <p style="margin-bottom: 0; font-size: 0.95rem;">Um verdadeiro café de hotel disponível todos os
+                        dias! Monte seu prato com pães frescos, frios premium, frutas, bolos caseiros, lanches regionais
+                        e pague apenas pelo que consumir. Liberdade para provar um pouco de tudo.</p>
+                </div>
+
+                <!-- HORÁRIO DE PICO VISUAL -->
+                <div class="peak-hour">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <polyline points="12 6 12 12 16 14" />
+                    </svg>
+                    Destaque: Viva essa experiência nas manhãs, nosso horário mais vibrante!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: CARDÁPIO COM FILTROS (COMPONENTE OBRIGATÓRIO) -->
+    <section id="cardapio" class="section-padding menu-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Nossas Delícias</h2>
+                <p>Explore as vitrines da Cheiro & Pão.</p>
+            </div>
+
+            <!-- FILTROS JS -->
+            <div class="menu-filters reveal">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="cafe">Café da Manhã</button>
+                <button class="filter-btn" data-filter="paes">Pães Artesanais</button>
+                <button class="filter-btn" data-filter="frios">Frios & Delicatessen</button>
+                <button class="filter-btn" data-filter="doces">Bolos & Doces</button>
+                <button class="filter-btn" data-filter="salgados">Salgados</button>
+                <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+            </div>
+
+            <!-- CARDS DE CATEGORIAS (FUNDO FOTO + OVERLAY) -->
+            <div class="menu-grid" id="menuGrid">
+
+                <div class="category-card reveal" data-category="cafe">
+                    <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Buffet de café da manhã">
+                    <div class="category-overlay">
+                        <h3>Buffet por Peso</h3>
+                        <p>Opções completas e regionais.</p>
+                    </div>
+                </div>
+
+                <div class="category-card reveal" data-category="paes">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Pães artesanais na cesta">
+                    <div class="category-overlay">
+                        <h3>Pães Artesanais</h3>
+                        <p>Mais de 20 tipos assados diariamente.</p>
+                    </div>
+                </div>
+
+                <div class="category-card reveal" data-category="frios">
+                    <img src="https://images.unsplash.com/photo-1582515073490-39981397c445?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Tábuas de queijos e frios">
+                    <div class="category-overlay">
+                        <h3>Delicatessen</h3>
+                        <p>Frios nobres e itens premium.</p>
+                    </div>
+                </div>
+
+                <div class="category-card reveal" data-category="doces">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1ea522?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Fatia de bolo fresco">
+                    <div class="category-overlay">
+                        <h3>Bolos & Doces</h3>
+                        <p>Roscas, biscoitos e receitas de família.</p>
+                    </div>
+                </div>
+
+                <div class="category-card reveal" data-category="salgados">
+                    <img src="https://images.unsplash.com/photo-1509358271058-acd22cc93898?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Salgados assados">
+                    <div class="category-overlay">
+                        <h3>Salgados Finos</h3>
+                        <p>Lanches perfeitos para a tarde.</p>
+                    </div>
+                </div>
+
+                <div class="category-card reveal" data-category="bebidas">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Xícara de café">
+                    <div class="category-overlay">
+                        <h3>Bebidas & Cafés</h3>
+                        <p>Cafés especiais e sucos naturais.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: AMBIENTE (GALERIA HORIZONTAL) -->
+    <section class="section-padding" style="padding-top: 0; background: var(--bg);">
+        <div class="container reveal">
+            <h3 style="color: var(--primary); font-size: 2rem; margin-bottom: 24px;">Conheça nossa casa</h3>
+            <div class="gallery-container">
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Ambiente do café"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Detalhe da vitrine"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Café servido"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1588665046200-410a80e60805?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Produção de pães"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: DEPOIMENTOS -->
+    <section id="avaliacoes" class="section-padding testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>O que dizem nossos clientes</h2>
+                <p>Nossa maior recompensa é fazer parte do seu dia a dia.</p>
+            </div>
+            <div class="test-grid">
+                <div class="test-card reveal">
+                    <div class="test-stars">★★★★★</div>
+                    <p class="test-quote">"Café da manhã de hotel, completo, cobrado a quilo, com opções unitárias.
+                        Ótimos itens e comida regional."</p>
+                    <div class="test-avatar">
+                        <div class="avatar-circle">M</div>
+                        <div><strong style="color: var(--primary)">Marina</strong><br><small
+                                style="color: var(--text-muted)">Local Guide</small></div>
+                    </div>
+                </div>
+                <div class="test-card reveal">
+                    <div class="test-stars">★★★★★</div>
+                    <p class="test-quote">"Uma casa muito bem concebida. Produtos de excelente qualidade, muitas opções
+                        de pães, roscas, bolos. Atendimento muito bom!"</p>
+                    <div class="test-avatar">
+                        <div class="avatar-circle">C</div>
+                        <div><strong style="color: var(--primary)">Carlos</strong><br><small
+                                style="color: var(--text-muted)">Cliente Frequente</small></div>
+                    </div>
+                </div>
+                <div class="test-card reveal">
+                    <div class="test-stars">★★★★★</div>
+                    <p class="test-quote">"Excelente centro gourmet, padaria nota 10, mais de 20 tipos de pães! É uma
+                        pequena estação que não decepciona."</p>
+                    <div class="test-avatar">
+                        <div class="avatar-circle">R</div>
+                        <div><strong style="color: var(--primary)">Ricardo</strong><br><small
+                                style="color: var(--text-muted)">Avaliação Google</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: LOCALIZAÇÃO -->
+    <section class="section-padding map-section reveal">
+        <div class="container">
+            <div class="map-wrapper">
+                <div class="map-info">
+                    <h3>📍 Nosso Empório</h3>
+                    <p style="margin: 16px 0; font-size: 1.1rem;">Estr. Min. Antônio Carlos Magalhães, 143<br>Leblon
+                        Center - Buraquinho<br>Lauro de Freitas - BA<br>CEP: 42700-000</p>
+                    <p style="font-size: 1.1rem; margin-bottom: 24px;"><strong>⏰ Horário:</strong><br>Todos os dias até
+                        as 20h30<br><em>(Consulte horários aos domingos e feriados)</em></p>
+                    <a href="https://api.whatsapp.com/send?phone=5571986670149&text=Olá!" target="_blank"
+                        rel="noopener noreferrer nofollow" class="btn-primary"
+                        style="background: var(--secondary); color: var(--text); box-shadow: none;">Falar com
+                        Atendimento</a>
+                </div>
+                <!-- IFRAME SEGURO DO GOOGLE MAPS -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.6200055106516!2d-38.318361!3d-12.8677777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7163fc2389f2a93%3A0xcaf759711681ab8b!2sCheiro%20%26%20P%C3%A3o!5e0!3m2!1spt-BR!2sbr!4v1716900000000"
+                    class="map-iframe" style="border:0;" allowfullscreen="" loading="lazy"
+                    title="Mapa de localização Cheiro & Pão em Buraquinho, Lauro de Freitas"
+                    sandbox="allow-scripts allow-same-origin"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3
+                        style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 16px; color: var(--secondary);">
+                        Cheiro & Pão</h3>
+                    <p style="color: #ccc; font-size: 0.95rem;">Padaria artesanal, delicatessen e empório gourmet. O
+                        lugar onde seu café da manhã vira um ritual inesquecível em Lauro de Freitas.</p>
+                </div>
+                <div>
+                    <h3>Contato & Delivery</h3>
+                    <ul class="footer-links">
+                        <li>📞 WhatsApp: (71) 98667-0149</li>
+                        <li>🛵 <a href="#" target="_blank" rel="noopener noreferrer nofollow"
+                                style="color: #ea1d2c; font-weight: bold;">Peça no iFood</a></li>
+                        <li>✉️ contato@cheiroepao.com.br</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/cheiroepao/" target="_blank"
+                            rel="noopener noreferrer nofollow" class="social-icon" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Menu Rápido</h3>
+                    <ul class="footer-links">
+                        <li><a href="#ritual">O Ritual</a></li>
+                        <li><a href="#cardapio">Nosso Cardápio</a></li>
+                        <li><a href="#avaliacoes">Depoimentos</a></li>
+                        <li><a href="#header">Voltar ao topo</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                style="text-align: center; color: #888; font-size: 0.85rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px;">
+                &copy; 2026 Cheiro & Pão Gourmet. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://api.whatsapp.com/send?phone=5571986670149&text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Cheiro%20%26%20Pão!"
+        target="_blank" rel="noopener noreferrer nofollow" class="wa-float">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+            <path
+                d="M12.031 6.172c-2.32 0-4.519.903-6.16 2.544-3.4 3.4-3.4 8.92 0 12.319l-1.14 4.14 4.25-1.11c1.55.85 3.3 1.3 5.09 1.3 6.04 0 10.96-4.91 10.96-10.96s-4.92-10.959-10.96-10.959z" />
+        </svg>
+        <span>Encomendas & Dúvidas</span>
+    </a>
+
+    <!-- CTA BAR FIXA (IFOOD/DELIVERY) -->
+    <div class="cta-bar" id="ctaBar">
+        <span>Bateu a fome em casa? 🥐</span>
+        <a href="#" target="_blank" rel="noopener noreferrer nofollow">
+            Pedir no iFood
+        </a>
+    </div>
+
+    <!-- BOTÃO VOLTAR AO TOPO (ESQUERDA) -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+    <!-- SCHEMA.ORG (JSON-LD) PARA SEO LOCAL -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Cheiro & Pão",
+      "image": "https://cheiroepao.com.br/hero-bg.jpg",
+      "@id": "https://cheiroepao.com.br",
+      "url": "https://cheiroepao.com.br",
+      "telephone": "+5571986670149",
+      "priceRange": "R$20 - R$40",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Estr. Min. Antônio Carlos Magalhães, 143, Leblon Center",
+        "addressLocality": "Lauro de Freitas",
+        "addressRegion": "BA",
+        "postalCode": "42700-000",
+        "addressCountry": "BR"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
+        "opens": "07:00",
+        "closes": "20:30"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.3",
+        "reviewCount": "1276"
+      }
+    }
+    </script>
+
+    <!-- INTELIGÊNCIA JAVASCRIPT (SEGURO E MODERNO) -->
+    <script>
+        // JS Usa const/let, sem eval() ou innerHTML.
+
+        // 1. SCROLL REVEAL (Intersection Observer)
+        const setupScrollReveal = () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); // Para animar apenas 1x
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        };
+
+        // 2. SISTEMA DE FILTRO DO CARDÁPIO (Componente Obrigatório)
+        const setupMenuFilters = () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const categoryCards = document.querySelectorAll('.category-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove ativo de todos os botões
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Adiciona ativo no botão clicado
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    // Mostra/Oculta os cards baseados no atributo data-category
+                    categoryCards.forEach(card => {
+                        if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                            card.classList.remove('hidden');
+                            // Pequena animação para resetar a visualização
+                            card.style.animation = 'none';
+                            card.offsetHeight; /* trigger reflow */
+                            card.style.animation = null;
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        };
+
+        // 3. CONTROLE DA CTA BAR E VOLTAR AO TOPO NO SCROLL
+        const handleScrollEvents = () => {
+            const ctaBar = document.getElementById('ctaBar');
+            const backToTop = document.getElementById('backToTop');
+            const header = document.getElementById('header');
+
+            window.addEventListener('scroll', () => {
+                const scrollPos = window.scrollY;
+
+                // CTA Bar Delivery
+                if (scrollPos > 600) {
+                    ctaBar.classList.add('show');
+                } else {
+                    ctaBar.classList.remove('show');
+                }
+
+                // Voltar ao Topo
+                if (scrollPos > 400) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+
+                // Sombra sutil no Header
+                if (scrollPos > 50) {
+                    header.style.boxShadow = '0 4px 20px rgba(107, 58, 42, 0.1)';
+                } else {
+                    header.style.boxShadow = 'none';
+                }
+            });
+        };
+
+        // 4. EVENTO CLICK VOLTAR AO TOPO
+        const setupBackToTop = () => {
+            const backToTopBtn = document.getElementById('backToTop');
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        };
+
+        // 5. INICIALIZAÇÃO
+        document.addEventListener('DOMContentLoaded', () => {
+            setupScrollReveal();
+            setupMenuFilters();
+            handleScrollEvents();
+            setupBackToTop();
+        });
+    </script>
+</body>
+
+</html>
